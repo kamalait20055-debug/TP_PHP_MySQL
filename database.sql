@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS tp03_chat CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE tp03_chat;
+CREATE TABLE IF NOT EXISTS messages (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    pseudonyme VARCHAR(30) NOT NULL,
+    contenu VARCHAR(500) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    INDEX idx_created_at (created_at)
+);
